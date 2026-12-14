@@ -1,0 +1,21 @@
+{
+  "name": "Yacht Club „Arcus” — Ośrodek Żeglarski w Rajgrodzie",
+  "short_name": "YC Arcus",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#102d42",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "assets/img/favicon-180.webp",
+      "sizes": "180x180",
+      "type": "image/webp"
+    },
+    {
+      "src": "assets/img/arcus-logo.webp",
+      "sizes": "512x511",
+      "type": "image/webp"
+    }
+  ]
+}

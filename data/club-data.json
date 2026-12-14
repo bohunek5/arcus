@@ -1,0 +1,286 @@
+{
+  "updatedAt": "2026-12-13",
+  "bulletin": {
+    "visible": true,
+    "badge": "Komunikat klubowy · 13.12.2026",
+    "title": "Nadzwyczajne Walne Zebranie Członków Y.C. Arcus",
+    "text": "Obrady ws. zmian statutowych w Ośrodku w Rajgrodzie przy ul. Szkolnej 7a. Projekty nowego statutu dostępne są w dziale Dokumenty.",
+    "linkText": "Porządek obrad i projekt statutu →",
+    "linkHref": "aktualnosci.html#zebranie-2026"
+  },
+  "contact": {
+    "marinaName": "Ośrodek Żeglarski Y.C. „Arcus” w Rajgrodzie",
+    "marinaAddress": "ul. Szkolna 7a, 19-206 Rajgród",
+    "managerName": "Jarek Jurkiewicz",
+    "managerPhone": "780-257-989",
+    "campsPhone": "729-884-688",
+    "officeName": "Yacht Club „Arcus” w Łomży (OPP)",
+    "officeAddress": "ul. Mazowiecka 1/30, 18-400 Łomża",
+    "krs": "0000071387",
+    "nip": "718-11-84-503",
+    "regon": "450009461",
+    "emailPrimary": "biuro@ycarcus.pl",
+    "emailSecondary": "yachtclubarcus@wp.pl",
+    "emailAudit": "komisja.rewizyjna@ycarcus.pl",
+    "emailStatute": "komisja.statutowa@ycarcus.pl",
+    "bankBS": "25 8768 0003 3900 0257 2000 0010",
+    "bankAlior": "94 2490 0005 0000 4500 6785 3484"
+  },
+  "authorities": {
+    "electedDate": "29 marca 2026 r.",
+    "board": [
+      {
+        "role": "Komandor",
+        "name": "Jarosław Jabłoński"
+      },
+      {
+        "role": "Wicekomandor",
+        "name": "Lech Czerniewski"
+      },
+      {
+        "role": "Sekretarz",
+        "name": "Grzegorz Fertak"
+      },
+      {
+        "role": "Skarbnik",
+        "name": "Piotr Murziński"
+      },
+      {
+        "role": "Członek Zarządu",
+        "name": "Karol Jagielski"
+      }
+    ],
+    "auditCommittee": [
+      {
+        "role": "Przewodniczący",
+        "name": "Robert Łukawski"
+      },
+      {
+        "role": "Sekretarz",
+        "name": "Tomasz Jurczak"
+      },
+      {
+        "role": "Członek",
+        "name": "Piotr Trzaska"
+      }
+    ],
+    "peerCourt": [
+      {
+        "role": "Przewodniczący",
+        "name": "Joanna Kozłowska"
+      },
+      {
+        "role": "Członek",
+        "name": "Mirosław Deresz"
+      },
+      {
+        "role": "Członek",
+        "name": "Mariusz Łukawski"
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "siemianowka-2025",
+      "date": "23–24.08.2025",
+      "category": "UKS Optimist · Zalew Siemianówka",
+      "title": "Złoto Mai Silkinis na Mistrzostwach Województwa Podlaskiego",
+      "excerpt": "Na Zalewie Siemianówka zawodniczka sekcji Optimist działającej przy Y.C. Arcus Rajgród — Maja Silkinis — wywalczyła 1. miejsce w klasie UKS Optimist. Na podium stanęły także Abigail Białołus (YKP Augustów) i Jakub Gryc (UKŻ Michałowo).",
+      "image": "assets/img/optimist-podium-2025.webp",
+      "imageAlt": "Podium Mistrzostw Województwa Podlaskiego UKS Optimist — 1. miejsce Maja Silkinis",
+      "featured": true
+    },
+    {
+      "id": "walne-2026",
+      "date": "29.03.2026",
+      "category": "Życie klubu · Walne Zebranie",
+      "title": "Walne Zebranie Sprawozdawczo-Wyborcze i nowe władze klubu",
+      "excerpt": "Członkowie stowarzyszenia wybrali władze Y.C. Arcus na kolejną kadencję (Komandor Jarosław Jabłoński) oraz powołali Komisję Statutową pracującą nad aktualizacją Statutu klubu.",
+      "image": "assets/img/marina-summer-pier.webp",
+      "imageAlt": "Słoneczny pomost mariny Yacht Club Arcus w Rajgrodzie",
+      "featured": true
+    },
+    {
+      "id": "michalowo",
+      "date": "Lato 2025",
+      "category": "Zgrupowanie · Optimist i ILCA",
+      "title": "Dziewięć dni treningów UKŻ Michałowo w naszej marinie",
+      "excerpt": "Gościliśmy zawodniczki i zawodników UKŻ Michałowo na intensywnym zgrupowaniu w klasach Optimist i olimpijskiej ILCA. Codzienna zaprawa kondycyjna i wielogodzinne treningi na Jeziorze Rajgrodzkim.",
+      "image": "assets/img/optimist-pier-youth.webp",
+      "imageAlt": "Młodzi żeglarze taklujący łódki klasy Optimist na pomoście Y.C. Arcus",
+      "featured": true
+    },
+    {
+      "id": "kopysc-2025",
+      "date": "Kwiecień 2025",
+      "category": "Kultura żeglarska · Szanty",
+      "title": "Y.C. Arcus na festiwalu szantowym Kopyść 2025",
+      "excerpt": "Reprezentacja klubu odwiedziła jeden z najstarszych festiwali szantowych w Polsce, spotykając się za kulisami z zaprzyjaźnionym zespołem Kill Water.",
+      "image": "assets/img/marina-arcus-fleet.webp",
+      "imageAlt": "Flota jachtów Y.C. Arcus przy pomoście",
+      "featured": false
+    },
+    {
+      "id": "regaty-2024",
+      "date": "17–18.08.2024",
+      "category": "Regaty · Jezioro Rajgrodzkie",
+      "title": "Wspólne regaty załóg Flyer, Optimist i Laser w Rajgrodzie",
+      "excerpt": "Młodzi żeglarze z Grajewa, Łomży i Michałowa ścigali się wspólnie na jachtach Flyer oraz w klasach Optimist i Laser. Dopisały wiatr, słońce i prawdziwie przyjacielska atmosfera.",
+      "image": "assets/img/regaty-integracyjne-2024.webp",
+      "imageAlt": "Jachty Flyer podczas wyścigu regatowego na Jeziorze Rajgrodzkim",
+      "featured": false
+    },
+    {
+      "id": "wystawa-40-lat",
+      "date": "15.04.2024",
+      "category": "Jubileusz 1984–2024 · Łomża",
+      "title": "Wystawa fotografii „40 lat Y.C. Arcus” w Hali Kultury",
+      "excerpt": "Czterdzieści lat historii klubu uczciliśmy wystawą archiwalnych zdjęć w holu Hali Kultury w Łomży (ul. Stary Rynek 6) oraz koncertem szant zespołu „Zupa Grzybowa”.",
+      "image": "assets/img/heritage-marina-bw.webp",
+      "imageAlt": "Archiwalna czarno-biała fotografia mariny Y.C. Arcus w Rajgrodzie",
+      "featured": false
+    }
+  ],
+  "regattas": [
+    {
+      "date": "24–25 maja 2026",
+      "title": "Regaty Rozpoczęcie Sezonu Żeglarskiego",
+      "description": "Uroczyste podniesienie bandery i pierwsze wspólne wyścigi na Jeziorze Rajgrodzkim.",
+      "badge": "Otwarcie sezonu",
+      "flagship": false
+    },
+    {
+      "date": "20–21 czerwca 2026",
+      "title": "Regaty Pożegnanie Szkoły – Powitanie Lata",
+      "description": "Czerwcowe spotkanie załóg klubowych, młodzieży i przyjaciół przystani.",
+      "badge": "Cykl klubowy",
+      "flagship": false
+    },
+    {
+      "date": "25–26 lipca 2026",
+      "title": "Regaty o „Błękitną Wstęgę Jeziora Rajgrodzkiego”",
+      "description": "Najstarsze i najbardziej prestiżowe regaty Yacht Clubu „Arcus”, rozgrywane nieprzerwanie od 1984 roku.",
+      "badge": "Od 1984 roku",
+      "flagship": true
+    },
+    {
+      "date": "22–23 sierpnia 2026",
+      "title": "Regaty „Niepełnosprawni Pod Żaglami Y.C. Arcus”",
+      "description": "Sierpniowe integracyjne zawody żeglarskie na akwenie Jeziora Rajgrodzkiego.",
+      "badge": "Regaty integracyjne",
+      "flagship": false
+    },
+    {
+      "date": "5–6 września 2026",
+      "title": "Regaty Pożegnanie Wakacji",
+      "description": "Wrześniowa rywalizacja na długiej trasie wokół wyspy trzcinowej.",
+      "badge": "Cykl klubowy",
+      "flagship": false
+    },
+    {
+      "date": "3–4 października 2026",
+      "title": "Regaty Zakończenie Sezonu Żeglarskiego",
+      "description": "Finałowe wyścigi, spotkanie przy szantach i podsumowanie sezonu w marinie.",
+      "badge": "Finał sezonu",
+      "flagship": false
+    }
+  ],
+  "charter": [
+    {
+      "name": "Venus — jacht motorowy (bez patentu)",
+      "people": "maks. 6 (komfortowo 4)",
+      "pricing": "1. godz. 80 zł · kolejna 60 zł · cały dzień 250 zł (z paliwem)",
+      "deposit": "500 zł"
+    },
+    {
+      "name": "Venus — jacht żaglowy kabinowy",
+      "people": "maks. 6 (komfortowo 4)",
+      "pricing": "doba 200 zł",
+      "deposit": "500 zł"
+    },
+    {
+      "name": "Flyer 3G — jacht żaglowy",
+      "people": "maks. 6",
+      "pricing": "do 2 godz. 100 zł · do 5 godz. 150 zł · 1 dzień 200 zł",
+      "deposit": "400 zł"
+    },
+    {
+      "name": "Wielki Trener — łódź szkoleniowa",
+      "people": "maks. 12",
+      "pricing": "1 dzień 500 zł",
+      "deposit": "500 zł"
+    },
+    {
+      "name": "Sztywna deska SUP",
+      "people": "1 osoba (do 130 kg)",
+      "pricing": "1. godz. 20 zł · kolejna 15 zł · cały dzień 60 zł",
+      "deposit": "—"
+    }
+  ],
+  "harborFees": [
+    {
+      "service": "Roczne miejsce do cumowania i zimowania",
+      "scope": "Członek klubu oraz osoba spoza klubu",
+      "price": "2000 zł / rok"
+    },
+    {
+      "service": "Miejsce do przycumowania w porcie",
+      "scope": "Postój gościnny",
+      "price": "20 zł / doba"
+    },
+    {
+      "service": "Usługa dźwigowa",
+      "scope": "Wodowanie lub wyciąganie jachtu żurawiem",
+      "price": "100 zł"
+    },
+    {
+      "service": "Mycie jachtu",
+      "scope": "Stanowisko portowe",
+      "price": "40 zł"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/img/marina-sunset.webp",
+      "thumb": "assets/img/marina-sunset-900.webp",
+      "title": "Wieczór w marinie Y.C. Arcus",
+      "caption": "Jachty zacumowane przy pomoście w Rajgrodzie o zachodzie słońca.",
+      "category": "marina"
+    },
+    {
+      "src": "assets/img/aerial-port-arcus.webp",
+      "thumb": "assets/img/aerial-port-arcus.webp",
+      "title": "Port Y.C. Arcus z lotu ptaka",
+      "caption": "Zatoka portowa w Rajgrodzie z 400-metrowym pomostem i budynkiem ośrodka.",
+      "category": "marina"
+    },
+    {
+      "src": "assets/img/regaty-omega-sails.webp",
+      "thumb": "assets/img/regaty-omega-sails-800.webp",
+      "title": "Żagle Omeg przed startem",
+      "caption": "Przygotowania załóg przy pomoście przed sygnałem startu regat.",
+      "category": "regaty"
+    },
+    {
+      "src": "assets/img/fleet-flyer-racing.webp",
+      "thumb": "assets/img/fleet-flyer-racing-800.webp",
+      "title": "Klubowe Flyery na trasie",
+      "caption": "Trzy jachty Flyer z emblematem Y.C. Arcus na Jeziorze Rajgrodzkim.",
+      "category": "regaty"
+    },
+    {
+      "src": "assets/img/optimist-regatta.webp",
+      "thumb": "assets/img/optimist-regatta-720.webp",
+      "title": "Młodzieżowa sekcja Optimist",
+      "caption": "Wyścigi i treningi najmłodszych żeglarzy na Jeziorze Rajgrodzkim.",
+      "category": "regaty"
+    },
+    {
+      "src": "assets/img/bojery-team-pier.webp",
+      "thumb": "assets/img/bojery-team-pier.webp",
+      "title": "Zima na lodzie — bojery",
+      "caption": "Uczestnicy zimowego zgrupowania bojerowego przy pomoście w Rajgrodzie.",
+      "category": "flota"
+    }
+  ]
+}
