@@ -532,17 +532,20 @@ window.addEventListener("arcus:gate-unlocked", async (ev) => {
 
 // Detect server mode vs static GitHub Pages mode on load
 (async () => {
-  try {
-    const res = await fetch("./api/session", { cache: "no-store" });
-    const ct = res.headers.get("content-type") || "";
-    if (res.ok && ct.includes("application/json")) {
-      staticMode = false;
-      const out = await res.json();
-      if (out.authenticated) await enterDashboard(out.user);
-      return;
+  const isKnownStaticHost = location.hostname.endsWith(".github.io") || location.protocol === "file:";
+  if (!isKnownStaticHost) {
+    try {
+      const res = await fetch("./api/session", { cache: "no-store" });
+      const ct = res.headers.get("content-type") || "";
+      if (res.ok && ct.includes("application/json")) {
+        staticMode = false;
+        const out = await res.json();
+        if (out.authenticated) await enterDashboard(out.user);
+        return;
+      }
+    } catch {
+      // Fall through to static preview mode
     }
-  } catch {
-    // Fall through to static GitHub Pages mode
   }
 
   staticMode = true;
